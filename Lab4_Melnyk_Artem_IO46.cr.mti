@@ -1,0 +1,15 @@
+C:/Schemotech/Lab4/Ex2_Melnyk_OR.v {1 {vlog -work work -nocovercells C:/Schemotech/Lab4/Ex2_Melnyk_OR.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module Ex2_OR
+
+Top level modules:
+	Ex2_OR
+
+} {} {}} C:/Schemotech/Lab4/lab4_melnyk_logic.v {1 {vlog -work work -nocovercells C:/Schemotech/Lab4/lab4_melnyk_logic.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module melnyk_logic
+
+Top level modules:
+	melnyk_logic
+
+} {} {}}
